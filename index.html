@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoldPrint | Now or Never</title>
+<meta name="description" content="Personalización premium DTF y sublimación. Camisetas, tazas, llaveros y cuadros metálicos. Packs y ofertas. Pedido inmediato por WhatsApp.">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --gold:#d4af37;
+    --black:#0a0a0a;
+    --white:#ffffff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial, Helvetica, sans-serif;line-height:1.5;background:var(--white);color:#111;overflow-x:hidden;}
+
+/* ===== HEADER ===== */
+header{background:linear-gradient(135deg,#000,#222);color:var(--gold);text-align:center;padding:40px 20px;}
+header h1{margin:0;font-size:2.6rem;text-transform:uppercase;}
+header p{color:#fff;opacity:.9;}
+
+/* ===== HERO ===== */
+.hero{position:relative;text-align:center;padding:60px 20px;background:url('https://upload.wikimedia.org/wikipedia/commons/7/7e/Heat_press_for_tshirt.png') center/cover no-repeat;background-size:cover;color:#fff;}
+.hero-overlay{background:rgba(0,0,0,0.65);padding:60px 20px;}
+.hero h2{font-size:2rem;margin-bottom:15px;}
+.hero p{max-width:500px;margin:0 auto 25px;font-size:1.05rem;}
+.hero .slogan{font-size:2.4rem;font-weight:bold;color:var(--gold);margin-bottom:25px;text-transform:uppercase;letter-spacing:1.5px;animation:glow 1.5s ease-in-out infinite alternate;}
+@keyframes glow{from{text-shadow:0 0 5px #d4af37,0 0 10px #d4af37,0 0 20px #d4af37;}to{text-shadow:0 0 10px #d4af37,0 0 20px #ffdd33,0 0 40px #ffdd33;}}
+.cta{display:inline-block;padding:18px 40px;background:var(--gold);color:#000;text-decoration:none;font-weight:bold;border-radius:50px;text-transform:uppercase;transition:all .3s ease;}
+.cta:hover{background:#ffdd33;}
+
+/* ===== SLIDER PRODUCTOS ===== */
+.slider-container{position:relative;margin:40px 0;overflow:hidden;}
+.slider{display:flex;transition:transform 0.5s ease-in-out;}
+.slide{min-width:100%;box-sizing:border-box;padding:0 10px;text-align:center;}
+.slide img{width:80%;max-width:300px;border-radius:12px;margin-bottom:15px;}
+.slide h3{margin:10px 0;}
+.slide .price{color:var(--gold);font-weight:bold;font-size:1.5rem;margin-bottom:10px;}
+.slide .buy-btn{display:inline-block;padding:10px 20px;background:var(--black);color:var(--gold);border-radius:12px;text-decoration:none;font-weight:bold;transition:all .3s ease;}
+.slide .buy-btn:hover{background:var(--gold);color:#000;}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);border:none;color:#fff;font-size:2rem;padding:10px;cursor:pointer;border-radius:50%;}
+.slider-btn.left{left:10px;}
+.slider-btn.right{right:10px;}
+
+/* ===== GALERÍA LUXURY ===== */
+.luxury-section{padding:60px 20px;text-align:center;background:#111;color:#fff;}
+.luxury-grid{display:flex;overflow-x:auto;gap:15px;padding:20px 0;scroll-behavior:smooth;}
+.luxury-card{flex:0 0 250px;border-radius:15px;overflow:hidden;border:1px solid #333;transition:all .3s ease;}
+.luxury-card:hover{transform:translateY(-5px);border-color:var(--gold);}
+.luxury-card img{width:100%;display:block;}
+.luxury-card .desc{padding:10px;color:var(--gold);font-weight:bold;text-align:center;}
+
+/* ===== TESTIMONIOS ===== */
+.testimonial-section{text-align:center;padding:60px 20px;}
+.testimonial-container{position:relative;overflow:hidden;max-width:700px;margin:auto;}
+.testimonial-slide{display:none;font-style:italic;font-size:1.1rem;margin-bottom:15px;}
+.testimonial-slide.active{display:block;}
+
+/* ===== FIDELIZACIÓN ===== */
+.points-card{background:linear-gradient(145deg,#000,#1a1a1a);color:var(--gold);border-radius:24px;padding:40px;max-width:550px;margin:auto;text-align:center;border:1px solid #333;margin-bottom:60px;}
+.points-container{display:flex;justify-content:center;gap:20px;margin:25px 0;}
+.point{width:45px;height:45px;border-radius:50%;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.2rem;}
+.point.active{background:var(--gold);color:#000;box-shadow:0 0 15px var(--gold);}
+
+/* ===== BOTONES FLOTANTES ===== */
+.floating{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:15px;z-index:999;}
+.float-btn{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;text-decoration:none;box-shadow:0 5px 15px rgba(0,0,0,0.4);}
+.whatsapp{background:#25D366;}
+.tiktok{background:#000;}
+
+/* ===== FOOTER ===== */
+footer{background:#000;color:#777;text-align:center;padding:30px 20px;font-size:.9rem;}
+@media(max-width:600px){.slide img{width:100%;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>GoldPrint</h1>
+<p>Now or never · Personalización Premium</p>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+<div class="hero-overlay">
+<div class="slogan">NOW OR NEVER</div>
+<h2>Imprime tus ideas en camisetas, tazas y más</h2>
+<p>DTF y sublimación profesional. Calidad premium sin pedidos mínimos.</p>
+<a class="cta" href="https://wa.me/34616540915?text=Hola GoldPrint, quiero un diseño personalizado.">Quiero mi diseño ahora</a>
+</div>
+</section>
+
+<!-- ===== SLIDER PRODUCTOS ===== -->
+<section>
+<h2 style="text-align:center;color:var(--gold)">Productos Destacados</h2>
+<div class="slider-container">
+<button class="slider-btn left" onclick="prevSlide()">&#10094;</button>
+<div class="slider" id="productSlider">
+<div class="slide">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Custom_tshirt_printing.png" alt="Camiseta DTF">
+<h3>Camiseta Premium</h3>
+<div class="price">19,99 €</div>
+<a class="buy-btn" target="_blank" href="https://wa.me/34616540915?text=Hola! Quiero una camiseta premium">Encargar</a>
+</div>
+<div class="slide">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Custom_printed_mugs.png" alt="Taza Sublimada">
+<h3>Taza Personalizada</h3>
+<div class="price">3,99 €</div>
+<a class="buy-btn" target="_blank" href="https://wa.me/34616540915?text=Hola! Quiero una taza personalizada">Encargar</a>
+</div>
+<div class="slide">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Keychain_metal.png" alt="Llavero">
+<h3>Llavero</h3>
+<div class="price">1,99 €</div>
+<a class="buy-btn" target="_blank" href="https://wa.me/34616540915?text=Hola! Quiero un llavero">Encargar</a>
+</div>
+<div class="slide">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Metallic_printed_frame.png" alt="Cuadro Metálico">
+<h3>Cuadro Metálico</h3>
+<div class="price">8,99 €</div>
+<a class="buy-btn" target="_blank" href="https://wa.me/34616540915?text=Hola! Quiero un cuadro metálico">Encargar</a>
+</div>
+<div class="slide">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Combo_pack.png" alt="Pack Inicio">
+<h3>Pack Inicio</h3>
+<div class="price">23,99 €</div>
+<a class="buy-btn" target="_blank" href="https://wa.me/34616540915?text=Hola! Quiero el Pack Inicio">Encargar</a>
+</div>
+</div>
+<button class="slider-btn right" onclick="nextSlide()">&#10095;</button>
+</div>
+</section>
+
+<!-- ===== GALERÍA LUXURY ===== -->
+<section class="luxury-section">
+<h2>Luxury Edition Gallery</h2>
+<div class="luxury-grid">
+<div class="luxury-card"><img src="https://r.jina.ai/i/62eb79049b9c4760a4308eda42f3b9ae" alt=""><div class="desc">Showroom Real</div></div>
+<div class="luxury-card"><img src="https://r.jina.ai/i/b257ce648e094c14981dec20fe2e2a99" alt=""><div class="desc">Lamborghini Huracán</div></div>
+<div class="luxury-card"><img src="https://r.jina.ai/i/79a2f1d0017c499ca48925fc4ab5fc5a" alt=""><div class="desc">BMW M4 Edition</div></div>
+<div class="luxury-card"><img src="https://r.jina.ai/i/5b8f62c68c6e44b89694c921358f2f45" alt=""><div class="desc">Bugatti Chiron</div></div>
+</div>
+</section>
+
+<!-- ===== TESTIMONIOS ===== -->
+<section class="testimonial-section">
+<h2 style="color:var(--gold);text-align:center">Clientes Satisfechos</h2>
+<div class="testimonial-container">
+<div class="testimonial-slide active">“La calidad se nota nada más tocarla. No es impresión barata.”<br><strong>— Cliente verificado</strong></div>
+<div class="testimonial-slide">“Pedí una y volví a por otra. Diseño y acabado de otro nivel.”<br><strong>— Cliente recurrente</strong></div>
+<div class="testimonial-slide">“Entrega rápida y profesional, ¡100% recomendable!”<br><strong>— Cliente feliz</strong></div>
+</div>
+</section>
+
+<!-- ===== FIDELIZACIÓN ===== -->
+<section>
+<div class="points-card">
+<i class="fas fa-crown" style="font-size:2rem;margin-bottom:10px;"></i>
+<h2>Tarjeta de Fidelidad</h2>
+<p>Completa 3 compras y obtén un <strong>40% de descuento</strong>.</p>
+<div id="pointsContainer" class="points-container">
+<div class="point">1</div><div class="point">2</div><div class="point">3</div>
+</div>
+<p id="discountMsg" style="font-weight:bold;margin-top:15px;"></p>
+</div>
+</section>
+
+<!-- ===== BOTONES FLOTANTES ===== -->
+<div class="floating">
+<a class="float-btn whatsapp" href="https://wa.me/34616540915?text=Hola GoldPrint, quiero más info" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a class="float-btn tiktok" href="https://www.tiktok.com/@goldprint_now_or_never" target="_blank"><i class="fab fa-tiktok"></i></a>
+</div>
+
+<footer>GoldPrint © 2025 · Now or never</footer>
+
+<script>
+// ===== SLIDER PRODUCTOS =====
+let currentSlide=0;
+const slides=document.querySelectorAll('.slide');
+function showSlide(index){
+slides.forEach((s,i)=>s.style.display=(i===index?'block':'none'));
+}
+function nextSlide(){currentSlide=(currentSlide+1)%slides.length;showSlide(currentSlide);}
+function prevSlide(){currentSlide=(currentSlide-1+slides.length)%slides.length;showSlide(currentSlide);}
+showSlide(currentSlide);
+setInterval(nextSlide,5000);
+
+// ===== TESTIMONIOS =====
+let currentTest=0;
+const testimonials=document.querySelectorAll('.testimonial-slide');
+function showTestimonial(index){
+testimonials.forEach((t,i)=>t.classList.toggle('active',i===index));
+}
+setInterval(()=>{currentTest=(currentTest+1)%testimonials.length;showTestimonial(currentTest);},6000);
+
+// ===== FIDELIZACIÓN =====
+let points=parseInt(localStorage.getItem('goldprintPoints'))||0;
+const pointsDivs=document.querySelectorAll('#pointsContainer .point');
+const discountMsg=document.getElementById('discountMsg');
+function updatePointsUI(){
+pointsDivs.forEach((div,index)=>{if(index<points){div.classList.add('active');div.innerHTML='<i class="fas fa-check"></i>';}else{div.classList.remove('active');div.innerHTML=index+1;}});
+discountMsg.innerHTML=points>=3?"🎉 40% DTO ACTIVO · Díselo al asesor ahora":`Te faltan ${3-points} compras para el premio.`;
+}
+function registerPurchase(){if(points<3){points++;localStorage.setItem('goldprintPoints',points);updatePointsUI();}}
+updatePointsUI();
+</script>
+
+</body>
+</html>
